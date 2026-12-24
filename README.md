@@ -2,6 +2,10 @@
 
 FX Pulse is a standalone FiveM resource for client performance monitoring, entity inspection, and server resource management. It runs on FXServer with ESX, QBCore, Qbox, or without a gameplay framework.
 
+![FX Pulse overview with frame rate, frame time history and entity pools](docs/overview.jpg)
+
+*Browser preview with sample data.*
+
 ## Install on FiveM
 
 1. Place the resource folder in your server's `resources` directory as `fx-pulse`. The shipped NUI lives in `web/build`.
@@ -50,3 +54,7 @@ Open the URL Vite prints. The browser preview uses fixture telemetry and simulat
 Run `npm run build` to type-check the frontend and regenerate `web/build`. Restart the resource to load the new files. The deployed resource serves fonts, icons, and scripts locally.
 
 Built for FiveM's [full-screen NUI](https://docs.fivem.net/docs/scripting-manual/nui-development/full-screen-nui/) and [OneSync](https://docs.fivem.net/docs/scripting-reference/onesync/). The resource uses the [MIT license](LICENSE). Bundled dependencies have their own [license notices](web/public/THIRD-PARTY-NOTICES.txt).
+
+## Need help with your server?
+
+FX Pulse is made by [Just Services](https://www.justservices.eu/en/fivem/?utm_source=github). Check a script for common bugs and lag in our [free Lua scanner](https://www.justservices.eu/en/scanner/?utm_source=github), or ask on [Discord](https://discord.gg/JW6aVd8Tqy).
